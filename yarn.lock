@@ -106,7 +106,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws/lambda-invoke-store@npm:^0.2.2":
+"@aws/lambda-invoke-store@npm:^0.2.4":
   version: 0.2.4
   resolution: "@aws/lambda-invoke-store@npm:0.2.4"
   checksum: 10c0/29d874d7c1a2d971e0c02980594204f89cda718f215f2fc52b6c56eacbdad1fa5f6ce1b358e5811f5cd35d04c76299a67a8aff95318446af2bdfb4910f213e13
@@ -250,7 +250,7 @@ __metadata:
     "@smithy/util-base64": "npm:^4.3.0"
     "@smithy/util-middleware": "npm:^4.2.8"
     "@smithy/util-utf8": "npm:^4.2.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -265,7 +265,7 @@ __metadata:
   dependencies:
     "@smithy/types": "npm:^4.12.0"
     "@smithy/util-base64": "npm:^4.3.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -280,8 +280,8 @@ __metadata:
   dependencies:
     "@ibm-cos/types": "workspace:*"
     "@ibm-cos/types-ibm": "workspace:*"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     premove: "npm:4.0.0"
     typescript: "npm:~5.8.3"
@@ -297,8 +297,8 @@ __metadata:
     "@ibm-cos/types": "workspace:*"
     "@smithy/property-provider": "npm:^4.2.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -320,8 +320,8 @@ __metadata:
     "@smithy/smithy-client": "npm:^4.10.11"
     "@smithy/types": "npm:^4.12.0"
     "@smithy/util-stream": "npm:^4.5.10"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -335,8 +335,8 @@ __metadata:
   resolution: "@ibm-cos/credential-provider-iam@workspace:packages-internal/credential-provider-iam"
   dependencies:
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     ibm-cloud-sdk-core: "npm:5.9.1"
@@ -355,8 +355,8 @@ __metadata:
     "@smithy/property-provider": "npm:^4.2.8"
     "@smithy/shared-ini-file-loader": "npm:^4.4.3"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     premove: "npm:4.0.0"
     typescript: "npm:~5.8.3"
@@ -377,8 +377,8 @@ __metadata:
     "@smithy/property-provider": "npm:^4.2.8"
     "@smithy/shared-ini-file-loader": "npm:^4.4.3"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -394,8 +394,8 @@ __metadata:
     "@ibm-cos/types": "workspace:*"
     "@smithy/property-provider": "npm:^4.2.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
@@ -416,8 +416,8 @@ __metadata:
     "@smithy/property-provider": "npm:^4.2.8"
     "@smithy/shared-ini-file-loader": "npm:^4.4.3"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -435,8 +435,8 @@ __metadata:
     "@smithy/property-provider": "npm:^4.2.8"
     "@smithy/shared-ini-file-loader": "npm:^4.4.3"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -477,11 +477,11 @@ __metadata:
     "@smithy/util-middleware": "npm:^4.2.8"
     "@smithy/util-stream": "npm:^4.5.10"
     "@smithy/util-utf8": "npm:^4.2.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
-    fast-xml-parser: "npm:5.7.3"
+    fast-xml-parser: "npm:5.12.1"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
     typescript: "npm:~5.8.3"
@@ -496,8 +496,8 @@ __metadata:
     "@smithy/middleware-endpoint": "npm:^4.4.10"
     "@smithy/smithy-client": "npm:^4.10.11"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     buffer: "npm:5.6.0"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
@@ -523,7 +523,7 @@ __metadata:
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
     "@smithy/util-config-provider": "npm:^4.2.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -539,7 +539,7 @@ __metadata:
     "@ibm-cos/types": "workspace:*"
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -581,7 +581,7 @@ __metadata:
     "@ibm-cos/types": "workspace:*"
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -596,7 +596,7 @@ __metadata:
   dependencies:
     "@ibm-cos/types": "workspace:*"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -611,8 +611,8 @@ __metadata:
   dependencies:
     "@ibm-cos/types": "workspace:*"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -625,11 +625,11 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ibm-cos/middleware-recursion-detection@workspace:packages-internal/middleware-recursion-detection"
   dependencies:
-    "@aws/lambda-invoke-store": "npm:^0.2.2"
+    "@aws/lambda-invoke-store": "npm:^0.2.4"
     "@ibm-cos/types": "workspace:*"
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -655,7 +655,7 @@ __metadata:
     "@smithy/util-middleware": "npm:^4.2.8"
     "@smithy/util-stream": "npm:^4.5.10"
     "@smithy/util-utf8": "npm:^4.2.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -674,8 +674,8 @@ __metadata:
     "@ibm-cos/types-ibm": "workspace:*"
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
@@ -693,7 +693,7 @@ __metadata:
     "@smithy/signature-v4": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
     "@smithy/util-middleware": "npm:^4.2.8"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -708,7 +708,7 @@ __metadata:
   dependencies:
     "@ibm-cos/types": "workspace:*"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -727,7 +727,7 @@ __metadata:
     "@smithy/core": "npm:^3.21.0"
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -744,7 +744,7 @@ __metadata:
     "@smithy/config-resolver": "npm:^4.4.6"
     "@smithy/node-config-provider": "npm:^4.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -764,8 +764,8 @@ __metadata:
     "@smithy/types": "npm:^4.12.0"
     "@smithy/util-hex-encoding": "npm:^4.2.0"
     "@smithy/util-utf8": "npm:^4.2.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     form-data: "npm:^4.0.6"
@@ -788,8 +788,8 @@ __metadata:
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/smithy-client": "npm:^4.10.11"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     ibm-cos-sdk-v2: "workspace:*"
@@ -808,8 +808,8 @@ __metadata:
     "@ibm-cos/types-ibm": "workspace:*"
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
@@ -826,7 +826,7 @@ __metadata:
     "@smithy/protocol-http": "npm:^5.3.8"
     "@smithy/signature-v4": "npm:^5.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -840,8 +840,8 @@ __metadata:
   resolution: "@ibm-cos/types-ibm@workspace:packages/types-ibm"
   dependencies:
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
@@ -854,7 +854,7 @@ __metadata:
   resolution: "@ibm-cos/types@workspace:packages-internal/types"
   dependencies:
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -867,8 +867,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ibm-cos/util-arn-parser@workspace:packages-internal/util-arn-parser"
   dependencies:
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -885,7 +885,7 @@ __metadata:
     "@smithy/types": "npm:^4.12.0"
     "@smithy/url-parser": "npm:^4.2.8"
     "@smithy/util-endpoints": "npm:^3.2.8"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -901,7 +901,7 @@ __metadata:
     "@ibm-cos/types": "workspace:*"
     "@smithy/querystring-builder": "npm:^4.2.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -916,7 +916,7 @@ __metadata:
   dependencies:
     "@ibm-cos/types": "workspace:*"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     bowser: "npm:^2.11.0"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
@@ -934,8 +934,8 @@ __metadata:
     "@ibm-cos/types": "workspace:*"
     "@smithy/node-config-provider": "npm:^4.3.8"
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
-    "@types/node": "npm:^20.14.8"
+    "@tsconfig/recommended": "npm:1.0.14"
+    "@types/node": "npm:^20.14.15"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
     premove: "npm:4.0.0"
@@ -954,10 +954,10 @@ __metadata:
   resolution: "@ibm-cos/xml-builder@workspace:packages-internal/xml-builder"
   dependencies:
     "@smithy/types": "npm:^4.12.0"
-    "@tsconfig/recommended": "npm:1.0.13"
+    "@tsconfig/recommended": "npm:1.0.14"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
-    fast-xml-parser: "npm:5.7.3"
+    fast-xml-parser: "npm:5.12.1"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
     typescript: "npm:~5.8.3"
@@ -1231,12 +1231,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/fs-minipass@npm:^4.0.0":
-  version: 4.0.1
-  resolution: "@isaacs/fs-minipass@npm:4.0.1"
-  dependencies:
-    minipass: "npm:^7.0.4"
-  checksum: 10c0/c25b6dc1598790d5b55c0947a9b7d111cfa92594db5296c3b907e2f533c033666f692a3939eadac17b1c7c40d362d0b0635dc874cbfe3e70db7c2b07cc97a5d2
+"@isaacs/nonrecursive-glob-match@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
+  checksum: 10c0/89f8535f3d8147649360de992f58fba2b0e97b687e18cdc16c5b34a6c52afff4f474d05c5a0b6411708614f368cf19c41b037d3a1c6c6821e02aee967d888e98
   languageName: node
   linkType: hard
 
@@ -1265,10 +1263,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nodable/entities@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "@nodable/entities@npm:2.1.0"
-  checksum: 10c0/5a4cba2b61a5b6c726328b18b1de6d033cae4a658a118644bf31e0bcbda126ea7b69385043dc556cf1ed859b9ca220e82b81b5e5c48ef1b519fb8ec104575dee
+"@nodable/entities@npm:^3.1.0":
+  version: 3.1.0
+  resolution: "@nodable/entities@npm:3.1.0"
+  checksum: 10c0/a1a2a081949a72da17846dc44962dc95a2bf5268867407fc4f6b686acda4dc5e9fd85f0398999969309b9f7fe0fbe85947a91c1ddac47eba8f9b58224c36f6fb
   languageName: node
   linkType: hard
 
@@ -2708,10 +2706,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsconfig/recommended@npm:1.0.13":
-  version: 1.0.13
-  resolution: "@tsconfig/recommended@npm:1.0.13"
-  checksum: 10c0/b0fae7ff8243621da68cd7a259499e1fd536e1aa3b3e3be233d30ab8d5bf046ec3dcc4ff68fc640435f421575e41e56bc735f61a1fe8a47b4475f3f2bf5ed882
+"@tsconfig/recommended@npm:1.0.14":
+  version: 1.0.14
+  resolution: "@tsconfig/recommended@npm:1.0.14"
+  checksum: 10c0/cc0c19807b5a11d5de7a42ba400274a34d372f9ac3e012e0b48aa1fd6a0aa51834bb918795794d5cfd7fc1700d42e3268fd5799752812af7f59983e8da606993
   languageName: node
   linkType: hard
 
@@ -2815,12 +2813,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^20.14.8":
-  version: 20.19.39
-  resolution: "@types/node@npm:20.19.39"
+"@types/node@npm:^20.14.15":
+  version: 20.19.43
+  resolution: "@types/node@npm:20.19.43"
   dependencies:
     undici-types: "npm:~6.21.0"
-  checksum: 10c0/1d16da7b5f47a7415b827fcf3b94d279febf4c14671afec74a03e47856b5270023d9beb1b9aeab4d3b622fd97d61a60206cfc2cca588663181331bc592468289
+  checksum: 10c0/9bcec3b5295bdd77ff0b44a528a69f7e22028c347507ba2c69be47ec84e30299f45043b222e9c86c510e138c9c53b2419dd5cd34920602a4a5a381c288075318
   languageName: node
   linkType: hard
 
@@ -2930,6 +2928,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"anynum@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "anynum@npm:1.0.1"
+  checksum: 10c0/cfda92c9215722fc4b15faa33d0eb3d5dfd28fba6cb67c1f50d214feaa7ba6497814a3e110777853585de6d91c8c962a1ae425b637d3598d9f9d8f6f6802e5bb
+  languageName: node
+  linkType: hard
+
 "argparse@npm:2.0.1, argparse@npm:^2.0.1":
   version: 2.0.1
   resolution: "argparse@npm:2.0.1"
@@ -2991,10 +2996,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"balanced-match@npm:^1.0.0":
-  version: 1.0.2
-  resolution: "balanced-match@npm:1.0.2"
-  checksum: 10c0/9308baf0a7e4838a82bbfd11e01b1cb0f0cf2893bc1676c27c2a8c0e70cbae1c59120c3268517a8ae7fb6376b4639ef81ca22582611dbee4ed28df945134aaee
+"balanced-match@npm:^4.0.2":
+  version: 4.0.4
+  resolution: "balanced-match@npm:4.0.4"
+  checksum: 10c0/07e86102a3eb2ee2a6a1a89164f29d0dbaebd28f2ca3f5ca786f36b8b23d9e417eb3be45a4acf754f837be5ac0a2317de90d3fcb7f4f4dc95720a1f36b26a17b
   languageName: node
   linkType: hard
 
@@ -3043,12 +3048,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^2.1.2":
-  version: 2.1.7
-  resolution: "brace-expansion@npm:2.1.7"
+"brace-expansion@npm:^5.0.12":
+  version: 5.1.4
+  resolution: "brace-expansion@npm:5.1.4"
   dependencies:
-    balanced-match: "npm:^1.0.0"
-  checksum: 10c0/17ee4194c85b05cde0a7b7c068eeef664440c027116ef42c3d35c13ebabdc9fd3eaf05c5c8a06dd0ca20ae012d652561d8ac2a699daa5cbee1f0510e5134ab4d
+    balanced-match: "npm:^4.0.2"
+  checksum: 10c0/6ee4d862ff25029b3d8955a1add3644a25e70832167e4ec92cbcdf2990491fa37ed5f352cdaaaee8ff26437552196d54a211e43125aa6197aa6ab4b185b3c2f7
   languageName: node
   linkType: hard
 
@@ -3153,13 +3158,6 @@ __metadata:
   version: 2.1.1
   resolution: "chardet@npm:2.1.1"
   checksum: 10c0/d8391dd412338442b3de0d3a488aa9327f8bcf74b62b8723d6bd0b85c4084d50b731320e0a7c710edb1d44de75969995d2784b80e4c13b004a6c7a0db4c6e793
-  languageName: node
-  linkType: hard
-
-"chownr@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "chownr@npm:3.0.0"
-  checksum: 10c0/43925b87700f7e3893296c8e9c56cc58f926411cce3a6e5898136daaf08f08b9a8eb76d37d3267e707d0dcc17aed2e2ebdf5848c0c3ce95cf910a919935c1b10
   languageName: node
   linkType: hard
 
@@ -3434,14 +3432,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+"cross-spawn@npm:7.1.0":
+  version: 7.1.0
+  resolution: "cross-spawn@npm:7.1.0"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/7da3139f52a5f4dd6855a671c36534d2a46c2a4924a26ec058b57c0a0b444090fe0b7dd03617d50bd866bce65404878d40860b7f6d97d0d3e6d8ffc6e0c7d11f
   languageName: node
   linkType: hard
 
@@ -3789,27 +3787,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-xml-builder@npm:^1.1.7":
-  version: 1.2.0
-  resolution: "fast-xml-builder@npm:1.2.0"
+"fast-xml-builder@npm:^1.3.2":
+  version: 1.3.2
+  resolution: "fast-xml-builder@npm:1.3.2"
   dependencies:
-    path-expression-matcher: "npm:^1.5.0"
-    xml-naming: "npm:^0.1.0"
-  checksum: 10c0/84bb105cd04e91d6dcb746c4dbaeb12903b510e7ab9a06ffde55b5a582e005559a87d84467f18a655c6c4baf098f696fd74cee3cbe1aea9d01385907768ba32d
+    path-expression-matcher: "npm:^1.6.2"
+    xml-naming: "npm:^0.3.0"
+  checksum: 10c0/804ab2f79937b92a03a583fa54b3dde389064fc98f775746d5ff1aec67691b38374b91dc26b7ebc76157712b9938f8b6e414f6cff44810e566e5f86646200065
   languageName: node
   linkType: hard
 
-"fast-xml-parser@npm:5.7.3":
-  version: 5.7.3
-  resolution: "fast-xml-parser@npm:5.7.3"
+"fast-xml-parser@npm:5.12.1":
+  version: 5.12.1
+  resolution: "fast-xml-parser@npm:5.12.1"
   dependencies:
-    "@nodable/entities": "npm:^2.1.0"
-    fast-xml-builder: "npm:^1.1.7"
-    path-expression-matcher: "npm:^1.5.0"
-    strnum: "npm:^2.2.3"
+    "@nodable/entities": "npm:^3.1.0"
+    fast-xml-builder: "npm:^1.3.2"
+    is-unsafe: "npm:^2.0.3"
+    path-expression-matcher: "npm:^1.6.2"
+    strnum: "npm:^2.5.1"
+    xml-naming: "npm:^0.3.0"
   bin:
     fxparser: src/cli/cli.js
-  checksum: 10c0/eeb802855e852ce16121396297f04131c6dbc74f863be94f19e26e386656bdb31677af469ddc6627983a48b99d8842888460ac5413063cb648fde547bb579978
+  checksum: 10c0/bac77c14de9eb09d28ff2931890fb72cc5c6a0dd73a6b586f677c032669d5006196b30f1505f0d32fbf640e16f5b2fdcc6d6276251f3d53dc3b7d85dd8c651e5
   languageName: node
   linkType: hard
 
@@ -4341,7 +4341,7 @@ __metadata:
     "@aws-crypto/sha256-browser": "npm:^5.2.0"
     "@aws-crypto/sha256-js": "npm:^5.2.0"
     "@aws-crypto/util": "npm:^5.2.0"
-    "@aws/lambda-invoke-store": "npm:^0.2.2"
+    "@aws/lambda-invoke-store": "npm:^0.2.4"
     "@ibm-cos/core": "workspace:*"
     "@ibm-cos/crc64-nvme": "workspace:*"
     "@ibm-cos/credential-provider-env": "workspace:*"
@@ -4411,11 +4411,11 @@ __metadata:
     "@smithy/util-utf8": "npm:^4.2.0"
     "@smithy/util-waiter": "npm:^4.2.8"
     "@tsconfig/node20": "npm:20.1.8"
-    "@types/node": "npm:^20.14.8"
+    "@types/node": "npm:^20.14.15"
     bowser: "npm:^2.11.0"
     concurrently: "npm:7.0.0"
     downlevel-dts: "npm:0.10.1"
-    fast-xml-parser: "npm:5.7.3"
+    fast-xml-parser: "npm:5.12.1"
     ibm-cloud-sdk-core: "npm:5.9.1"
     premove: "npm:4.0.0"
     tslib: "npm:^2.6.2"
@@ -4628,6 +4628,13 @@ __metadata:
   version: 2.1.0
   resolution: "is-unicode-supported@npm:2.1.0"
   checksum: 10c0/a0f53e9a7c1fdbcf2d2ef6e40d4736fdffff1c9f8944c75e15425118ff3610172c87bf7bc6c34d3903b04be59790bb2212ddbe21ee65b5a97030fc50370545a5
+  languageName: node
+  linkType: hard
+
+"is-unsafe@npm:^2.0.3":
+  version: 2.0.3
+  resolution: "is-unsafe@npm:2.0.3"
+  checksum: 10c0/509ee09ccaa2613c95e3625c39be029fc8838cce29e1582a560d7f11291516cfad55178efbb1062ac50267064a08ce8c724757d0b90c6b45d6ee5e4b121d45a6
   languageName: node
   linkType: hard
 
@@ -5078,12 +5085,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^9.0.7":
-  version: 9.0.9
-  resolution: "minimatch@npm:9.0.9"
+"minimatch@npm:11.0.8":
+  version: 11.0.8
+  resolution: "minimatch@npm:11.0.8"
   dependencies:
-    brace-expansion: "npm:^2.0.2"
-  checksum: 10c0/0b6a58530dbb00361745aa6c8cffaba4c90f551afe7c734830bd95fd88ebf469dd7355a027824ea1d09e37181cfeb0a797fb17df60c15ac174303ac110eb7e86
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/9f4cfaa792adbd78f3aed1fec74ff9af94bfed6832f31a4f5fa36cf9bb928b2f8fdacbeccc2ea6617e9ec09ce5f5d386eb3efb59b29915b43a1884fc689749c5
   languageName: node
   linkType: hard
 
@@ -5169,14 +5177,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minipass@npm:^5.0.0 || ^6.0.2 || ^7.0.0, minipass@npm:^7.0.2, minipass@npm:^7.0.3, minipass@npm:^7.0.4, minipass@npm:^7.1.2, minipass@npm:^7.1.3":
+"minipass@npm:^5.0.0 || ^6.0.2 || ^7.0.0, minipass@npm:^7.0.2, minipass@npm:^7.0.3, minipass@npm:^7.1.2, minipass@npm:^7.1.3":
   version: 7.1.3
   resolution: "minipass@npm:7.1.3"
   checksum: 10c0/539da88daca16533211ea5a9ee98dc62ff5742f531f54640dd34429e621955e91cc280a91a776026264b7f9f6735947629f920944e9c1558369e8bf22eb33fbb
   languageName: node
   linkType: hard
 
-"minizlib@npm:^3.0.1, minizlib@npm:^3.1.0":
+"minizlib@npm:^3.0.1":
   version: 3.1.0
   resolution: "minizlib@npm:3.1.0"
   dependencies:
@@ -5736,10 +5744,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-expression-matcher@npm:^1.5.0":
-  version: 1.5.0
-  resolution: "path-expression-matcher@npm:1.5.0"
-  checksum: 10c0/646cb5bc66cd7d809a52288336f3ac1e6223f156fd8e912936e490e590f7f93e8056d4fd25fcbcc7da61bb698fa520112cb050372a3f65e7b79bd4afa0f77610
+"path-expression-matcher@npm:^1.6.2":
+  version: 1.6.2
+  resolution: "path-expression-matcher@npm:1.6.2"
+  checksum: 10c0/8241302f563de367a81acacd417055a22dd3792a84700569dc2a7888da31aa18eb01131c55f05200c92790b6c45b01fee1984b02540cc5f15726ba1b73a8a075
   languageName: node
   linkType: hard
 
@@ -5814,13 +5822,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-selector-parser@npm:^6.1.3":
-  version: 6.1.4
-  resolution: "postcss-selector-parser@npm:6.1.4"
+"postcss-selector-parser@npm:6.1.5":
+  version: 6.1.5
+  resolution: "postcss-selector-parser@npm:6.1.5"
   dependencies:
     cssesc: "npm:^3.0.0"
     util-deprecate: "npm:^1.0.2"
-  checksum: 10c0/996f3290dee08ecb073d5f396d1134e619494cfd83140aec07a29618ee1e76d370769a8959d4c0cfefb24aa96dcffa4e7c4937dd881e03b735d50cba959ceb19
+  checksum: 10c0/1b328959d68b90a680979cfb99501fe3781f2da61e56748a912c9a9c8c20f9644a0bd510ac820d74d94ed0990bce747aea75cc5b17b966ea3a70c7c1932d31fd
   languageName: node
   linkType: hard
 
@@ -6443,10 +6451,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strnum@npm:^2.2.3":
-  version: 2.2.3
-  resolution: "strnum@npm:2.2.3"
-  checksum: 10c0/1ee78101f1cd73a5b32f63cfd0be501bd246801a002f5987efef903a49e9297d1b63574e302ab3c06ee5e715c524d6cbdfef010e372ec1ea848e0179836cc208
+"strnum@npm:^2.5.1":
+  version: 2.5.1
+  resolution: "strnum@npm:2.5.1"
+  dependencies:
+    anynum: "npm:^1.0.1"
+  checksum: 10c0/8624abed504759ec6f3e1511823c15f39ab3161a9f7c5905fed54d95c4e5a41e02e2e9fb538da3ed6c6f667a978df9c4456aed8146ddfb7b2790001cd2afda7c
   languageName: node
   linkType: hard
 
@@ -6497,16 +6507,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:7.5.16":
-  version: 7.5.16
-  resolution: "tar@npm:7.5.16"
-  dependencies:
-    "@isaacs/fs-minipass": "npm:^4.0.0"
-    chownr: "npm:^3.0.0"
-    minipass: "npm:^7.1.2"
-    minizlib: "npm:^3.1.0"
-    yallist: "npm:^5.0.0"
-  checksum: 10c0/4f37f3c4bd2ca2755fd736a5df1d573c1a868ec1b1e893346aeafa95ac510f9e2fd1469420bd866cc7904799e5bd4ac62b5d4f03fe27747d6e1e373b44505c5c
+"tar@npm:8.0.2":
+  version: 8.0.2
+  resolution: "tar@npm:8.0.2"
+  checksum: 10c0/fbdf2240bbcf40e8a04a33f5ce5a0de51265bebc09a6a9fdefe913cd0ed15b26d7144d94fb5f535d8b2f1ab6a122b492b197310f533a73c9d5e7aee040a33157
   languageName: node
   linkType: hard
 
@@ -6706,10 +6710,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:^6.28.0":
-  version: 6.28.1
-  resolution: "undici@npm:6.28.1"
-  checksum: 10c0/9c7c277da83972f4f506d564b1d627e3e78aadf866915eab768d96fc70daeae8ff7d87d0cdb32403ae1afdf3aef0f11715e0847d66910fda62822c33c5a7e674
+"undici@npm:6.29.1":
+  version: 6.29.1
+  resolution: "undici@npm:6.29.1"
+  checksum: 10c0/2d6970289fcbaca69a484e968fbb5e6fdadf7d9bff30bb5476f71b619d143ec76df1c75a309ac3cb3b3d78238793c613dcaad47dc9d92b63f9e8e73b86ffec23
   languageName: node
   linkType: hard
 
@@ -6876,10 +6880,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xml-naming@npm:^0.1.0":
-  version: 0.1.0
-  resolution: "xml-naming@npm:0.1.0"
-  checksum: 10c0/8c7614865361bcb7e53e3e091dac21c567e2b92d447919b2f072775aa9dcfc94a5255bd52fbaa0fd53c93513e53a23a6a835218ad2af512451dbc678392f85fe
+"xml-naming@npm:^0.3.0":
+  version: 0.3.1
+  resolution: "xml-naming@npm:0.3.1"
+  checksum: 10c0/c593c86a50ad6ce94f15cac7998787decf937d01aba8b4ba70d8afa7fa8f7f4fbbbe6abe1db8868338044dd4510b07926228597ba7d22d3edc15d1ccf2cf6b73
   languageName: node
   linkType: hard
 
@@ -6894,13 +6898,6 @@ __metadata:
   version: 4.0.0
   resolution: "yallist@npm:4.0.0"
   checksum: 10c0/2286b5e8dbfe22204ab66e2ef5cc9bbb1e55dfc873bbe0d568aa943eb255d131890dfd5bf243637273d31119b870f49c18fcde2c6ffbb7a7a092b870dc90625a
-  languageName: node
-  linkType: hard
-
-"yallist@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "yallist@npm:5.0.0"
-  checksum: 10c0/a499c81ce6d4a1d260d4ea0f6d49ab4da09681e32c3f0472dee16667ed69d01dae63a3b81745a24bd78476ec4fcf856114cb4896ace738e01da34b2c42235416
   languageName: node
   linkType: hard
 

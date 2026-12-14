@@ -1,6 +1,6 @@
 {
   "name": "@ibm-cos/middleware-recursion-detection",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "scripts": {
     "build": "concurrently 'yarn:build:types' 'yarn:build:es' && yarn build:cjs",
     "build:cjs": "node ../../scripts/compilation/inline middleware-recursion-detection",
@@ -24,7 +24,7 @@
   },
   "license": "Apache-2.0",
   "dependencies": {
-    "@aws/lambda-invoke-store": "^0.2.2",
+    "@aws/lambda-invoke-store": "^0.2.4",
     "@ibm-cos/types": "workspace:*",
     "@smithy/protocol-http": "^5.3.8",
     "@smithy/types": "^4.12.0",
@@ -50,7 +50,7 @@
     "directory": "packages/middleware-recursion-detection"
   },
   "devDependencies": {
-    "@tsconfig/recommended": "1.0.13",
+    "@tsconfig/recommended": "1.0.14",
     "concurrently": "7.0.0",
     "downlevel-dts": "0.10.1",
     "premove": "4.0.0",
